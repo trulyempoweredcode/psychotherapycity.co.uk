@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>City of London Psychotherapist | Amanda Falkson</title>
+    <meta name="description" content="Experienced psychotherapist in the City of London. Face to face and online therapy for professionals, lawyers, and high net worth individuals.">
+    <!-- SCHEMA: Add ProfessionalService structured data during build phase -->
+    <!-- MOBILE: Consider sticky CTA bar on scroll for mobile build -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Inter', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 16px; line-height: 1.6; color: #222; background: #fff; }
+        a { color: #222; text-decoration: underline; }
+        a:hover { color: #444; }
+        .container { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+        nav { background: #fff; border-bottom: 1px solid #ccc; padding: 16px 0; position: sticky; top: 0; z-index: 100; }
+        .nav-inner { max-width: 960px; margin: 0 auto; padding: 0 24px; display: flex; justify-content: space-between; align-items: center; }
+        .nav-brand { font-size: 18px; font-weight: 700; text-decoration: none; color: #222; }
+        .nav-brand span { font-weight: 400; color: #666; font-size: 16px; display: block; }
+        .nav-links { display: flex; gap: 24px; align-items: center; list-style: none; flex-wrap: wrap; }
+        .nav-links a { text-decoration: none; color: #444; font-size: 16px; }
+        .nav-links a:hover { color: #222; }
+        .nav-links .active a { font-weight: 600; color: #222; }
+        .nav-dropdown { position: relative; }
+        .nav-dropdown-menu { display: none; position: absolute; top: 100%; left: 0; background: #fff; border: 1px solid #ccc; padding: 8px 0; min-width: 220px; white-space: nowrap; z-index: 200; }
+        .nav-dropdown:hover .nav-dropdown-menu { display: block; }
+        .nav-dropdown-menu a { display: block; padding: 8px 20px; font-size: 16px; }
+        .nav-dropdown-menu a:hover { background: #f5f5f5; }
+        .nav-cta { background: #222; color: #fff !important; padding: 10px 20px; text-decoration: none !important; font-weight: 600; font-size: 16px; }
+        .nav-cta:hover { background: #444; }
+        .nav-toggle { display: none; background: none; border: 1px solid #ccc; padding: 8px 12px; font-size: 16px; cursor: pointer; }
+        @media (max-width: 768px) {
+            .nav-toggle { display: block; }
+            .nav-links { display: none; flex-direction: column; width: 100%; gap: 0; padding-top: 16px; }
+            .nav-links.open { display: flex; }
+            .nav-links li { padding: 8px 0; }
+            .nav-dropdown-menu { position: static; border: none; padding-left: 16px; display: none; }
+            .nav-dropdown:hover .nav-dropdown-menu { display: block; }
+        }
+        .hero { background: #f5f5f5; padding: 80px 0; }
+        .hero-content { max-width: 960px; margin: 0 auto; padding: 0 24px; display: flex; gap: 48px; align-items: center; }
+        .hero-text { flex: 1; }
+        .hero-image { flex: 0 0 320px; }
+        .hero h1 { font-size: 36px; font-weight: 700; line-height: 1.2; margin-bottom: 8px; color: #222; }
+        .hero .rotating-words { color: #444; font-style: italic; }
+        .hero .subtitle { font-size: 18px; color: #444; margin-bottom: 24px; line-height: 1.5; }
+        .hero .tick-points { list-style: none; margin-bottom: 28px; }
+        .hero .tick-points li { font-size: 16px; color: #222; margin-bottom: 8px; }
+        .btn-primary { display: inline-block; background: #222; color: #fff; padding: 14px 32px; text-decoration: none; font-weight: 600; font-size: 16px; border: none; cursor: pointer; }
+        .btn-primary:hover { background: #444; color: #fff; }
+        .btn-secondary { display: inline-block; background: #fff; color: #222; padding: 14px 32px; text-decoration: none; font-weight: 600; font-size: 16px; border: 2px solid #222; cursor: pointer; }
+        .btn-secondary:hover { background: #f5f5f5; }
+        @media (max-width: 768px) {
+            .hero-content { flex-direction: column-reverse; gap: 32px; }
+            .hero-image { flex: none; width: 100%; }
+            .hero h1 { font-size: 28px; }
+        }
+        .img-placeholder { border: 2px dashed #999; background: #f5f5f5; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 15px; min-height: 200px; text-align: center; color: #666; }
+        .img-placeholder .label { font-weight: 700; text-transform: uppercase; font-size: 16px; margin-bottom: 4px; }
+        .img-placeholder .alt-text { font-size: 16px; font-style: italic; }
+        section { padding: 64px 0; }
+        section.alt-bg { background: #f5f5f5; }
+        section.dark-bg { background: #333; color: #fff; }
+        h2 { font-size: 28px; font-weight: 700; margin-bottom: 16px; }
+        h3 { font-size: 20px; font-weight: 600; margin-bottom: 12px; }
+        .section-subtitle { font-size: 18px; color: #666; margin-bottom: 32px; }
+        .text-center { text-align: center; }
+        .featured-bar { padding: 40px 0; border-bottom: 1px solid #ccc; }
+        .featured-bar h3 { text-align: center; font-size: 16px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; color: #999; margin-bottom: 24px; }
+        .featured-logos { display: flex; gap: 32px; justify-content: center; align-items: center; flex-wrap: wrap; }
+        .featured-logo-placeholder { border: 2px dashed #999; background: #f5f5f5; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 15px 24px; min-width: 140px; min-height: 60px; text-align: center; color: #666; }
+        .featured-logo-placeholder .label { font-weight: 700; text-transform: uppercase; font-size: 16px; margin-bottom: 2px; }
+        .featured-logo-placeholder .alt-text { font-size: 16px; font-style: italic; }
+        .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+        .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; }
+        @media (max-width: 768px) { .grid-3, .grid-2 { grid-template-columns: 1fr; } }
+        .card { background: #fff; border: 1px solid #ccc; padding: 32px; }
+        .testimonial { border-left: 3px solid #999; padding: 24px 32px; margin: 24px 0; background: #f5f5f5; }
+        .testimonial.on-white { background: #fff; }
+        .testimonial p { font-style: italic; color: #444; margin-bottom: 8px; }
+        .testimonial cite { font-style: normal; font-size: 16px; color: #666; }
+        .trust-bar { padding: 40px 0; background: #f5f5f5; border-top: 1px solid #ccc; }
+        .trust-items { display: flex; gap: 32px; justify-content: center; flex-wrap: wrap; margin-top: 16px; }
+        .trust-item { font-size: 16px; color: #444; }
+        .trust-item strong { color: #222; }
+        .cta-banner { padding: 64px 0; background: #333; color: #fff; text-align: center; }
+        .cta-banner h2 { color: #fff; margin-bottom: 12px; }
+        .cta-banner p { color: #ccc; margin-bottom: 24px; font-size: 18px; }
+        .cta-banner .btn-primary { background: #fff; color: #222; }
+        .cta-banner .btn-primary:hover { background: #f5f5f5; }
+        footer { background: #222; color: #999; padding: 48px 0 24px; }
+        footer h4 { color: #fff; font-size: 18px; margin-bottom: 12px; }
+        footer a { color: #999; }
+        footer a:hover { color: #fff; }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px; margin-bottom: 32px; }
+        @media (max-width: 768px) { .footer-grid { grid-template-columns: 1fr; } }
+        .footer-bottom { border-top: 1px solid #444; padding-top: 24px; font-size: 16px; text-align: center; }
+        .footer-links { list-style: none; }
+        .footer-links li { margin-bottom: 8px; }
+        .help-list { list-style: none; }
+        .help-list li { padding: 8px 0; padding-left: 28px; position: relative; }
+        .help-list li::before { content: "\2014"; position: absolute; left: 0; color: #999; }
+        .issues-grid { display: flex; flex-wrap: wrap; gap: 12px; }
+        .issue-tag { background: #f5f5f5; border: 1px solid #ccc; padding: 8px 16px; font-size: 16px; color: #444; text-decoration: none; }
+        .issue-tag:hover { background: #222; color: #fff; border-color: #222; }
+        .podcast-placeholder { border: 2px dashed #999; background: #f5f5f5; padding: 24px; text-align: center; color: #666; }
+        .content-gap { border: 2px dashed #999; background: #fff; padding: 15px; margin-top: 16px; text-align: center; color: #666; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="nav-inner">
+        <a href="index.html" class="nav-brand">Amanda Falkson<span>Psychotherapist &amp; Counsellor</span></a>
+        <button class="nav-toggle" aria-label="Toggle navigation" onclick="document.querySelector('.nav-links').classList.toggle('open')">Menu</button>
+        <ul class="nav-links">
+            <li class="active"><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li class="nav-dropdown">
+                <a href="issues.html">Issues I Work With &#9662;</a>
+                <div class="nav-dropdown-menu">
+                    <a href="issues.html#stress-anxiety">Stress &amp; Anxiety</a>
+                    <a href="issues.html#trauma">Trauma &amp; PTSD</a>
+                    <a href="issues.html#boundaries">Boundaries</a>
+                    <a href="issues.html#bullying">Bullying &amp; Undermining</a>
+                    <a href="issues.html#overwhelm">Overwhelm &amp; Burnout</a>
+                    <a href="issues.html#imposter">Imposter Syndrome</a>
+                    <a href="issues.html#confidence">Confidence &amp; Self-belief</a>
+                    <a href="issues.html#crisis">Crisis</a>
+                    <a href="issues.html#wealth">Wealth &amp; HNWI</a>
+                    <a href="issues.html#retirement">Retirement</a>
+                </div>
+            </li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="faq.html">FAQs</a></li>
+            <li><a href="pricing.html">Pricing &amp; Payment</a></li>
+            <li><a href="contact.html" class="nav-cta">Book a Conversation</a></li>
+        </ul>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <div class="hero-text">
+            <h1>Move through life with more...<br><span class="rotating-words">Clarity. Ease. Calm. Self-belief.</span></h1>
+            <p class="subtitle">I am an experienced psychotherapist and counsellor, here to support you through personal and professional challenges and crises &mdash; helping you to reflect and make thoughtful choices that work best for you.</p>
+            <ul class="tick-points">
+                <li>&#10003; Senior City of London psychotherapist, practising since 2004</li>
+                <li>&#10003; Specialists in lawyers, financial professionals, creatives &amp; high net worth individuals</li>
+                <li>&#10003; Face to face in the City and online across the UK &amp; internationally</li>
+            </ul>
+            <a href="contact.html" class="btn-primary">Book a Conversation</a>
+        </div>
+        <div class="hero-image">
+            <div class="img-placeholder" style="min-height:380px;">
+                <span class="label">Image Placeholder</span>
+                <span class="alt-text">Alt: Professional headshot of Amanda Falkson</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="featured-bar">
+    <div class="container">
+        <h3>As Featured In</h3>
+        <div class="featured-logos">
+            <div class="featured-logo-placeholder"><span class="label">Image Placeholder</span><span class="alt-text">Alt: Media logo 1</span></div>
+            <div class="featured-logo-placeholder"><span class="label">Image Placeholder</span><span class="alt-text">Alt: Media logo 2</span></div>
+            <div class="featured-logo-placeholder"><span class="label">Image Placeholder</span><span class="alt-text">Alt: Media logo 3</span></div>
+            <div class="featured-logo-placeholder"><span class="label">Image Placeholder</span><span class="alt-text">Alt: Media logo 4</span></div>
+        </div>
+        <div class="content-gap"><strong>CONTENT NEEDED:</strong> Please supply individual media/publication logos and names for the As Featured In bar.</div>
+    </div>
+</div>
+
+<section>
+    <div class="container">
+        <div class="grid-2">
+            <div>
+                <h2>What Could Change for You</h2>
+                <p style="color:#444; margin-bottom:20px;"><strong>You may already know something needs to shift.</strong> In a warm, practical and collaborative way, I can help you to:</p>
+                <ul class="help-list">
+                    <li>Untangle what feels complicated</li>
+                    <li>Reflect and make sense of things</li>
+                    <li>Step back from the detail to see the bigger picture</li>
+                    <li>Gain different perspectives</li>
+                    <li>Make different choices and create change</li>
+                    <li>Locate your inner resources and resilience</li>
+                    <li>Set and keep boundaries</li>
+                    <li>Navigate or leave challenging relationships</li>
+                    <li>Increase your self-belief</li>
+                    <li>Communicate in a more empowered way</li>
+                    <li>Manage anxiety and cope with loss</li>
+                    <li>Reconcile with the past and move forward with greater ease</li>
+                </ul>
+            </div>
+            <div>
+                <div class="img-placeholder" style="min-height:340px;">
+                    <span class="label">Image Placeholder</span>
+                    <span class="alt-text">Alt: Calm professional therapy setting or City of London view</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="alt-bg">
+    <div class="container">
+        <div class="testimonial on-white">
+            <p>"After a professional crisis my self esteem was low. I was confused, depressed and angry. Amanda helped me understand and move forward with confidence. Amanda is perceptive and is able to get straight to the heart of the matter, while all the time remaining affirming and non-judgemental. I strongly recommend her."</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container text-center">
+        <h2>Is This You?</h2>
+        <p class="section-subtitle">Facing challenges or crises alone can lead to overthinking, procrastination and a sense of overwhelm that can feel paralysing.</p>
+    </div>
+    <div class="container">
+        <div class="grid-3">
+            <div class="card">
+                <h3>Feeling Overwhelmed</h3>
+                <p>Long hours, relentless deadlines and demanding responsibilities are taking their toll. You are pushing through, but something feels unsustainable.</p>
+            </div>
+            <div class="card">
+                <h3>Navigating a Crisis</h3>
+                <p>Divorce, bereavement, serious illness, or professional upheaval. You are maintaining professionalism at work while privately struggling.</p>
+            </div>
+            <div class="card">
+                <h3>Questioning Yourself</h3>
+                <p>Despite your achievements, self-doubt persists. You may feel like a fraud, question your direction, or find your confidence quietly eroding.</p>
+            </div>
+        </div>
+        <div class="text-center" style="margin-top:32px;">
+            <p style="color:#444; margin-bottom:16px;">Working with an empathetic, insightful therapist who understands the pressures of both business and personal life helps you uncover what is really going on and move forward with clarity and purpose.</p>
+            <a href="issues.html" class="btn-secondary">Explore Issues I Work With</a>
+        </div>
+    </div>
+</section>
+
+<div class="cta-banner">
+    <div class="container">
+        <h2>When You Are Ready to Talk</h2>
+        <p>I would be glad to hear from you. The first step is a conversation.</p>
+        <a href="contact.html" class="btn-primary">Book a Conversation</a>
+    </div>
+</div>
+
+<section>
+    <div class="container">
+        <h2 class="text-center">Someone Firmly in Your Corner</h2>
+        <p class="section-subtitle text-center"><strong>You deserve support that is both professional and personal.</strong> Clients variously describe me as their psychotherapist, counsellor, coach or mentor. Here is how they experience working with me:</p>
+        <div class="grid-2">
+            <div class="card">
+                <h3>A Trusted Sounding Board</h3>
+                <p>An ally, firmly in your corner with your best interests at heart. Highly experienced in both personal and professional challenges.</p>
+            </div>
+            <div class="card">
+                <h3>Authentic &amp; Confidential</h3>
+                <p>Someone with whom you can be authentically yourself. Someone you can speak openly with, in complete confidence.</p>
+            </div>
+        </div>
+        <div class="testimonial" style="margin-top:32px;">
+            <p>"In my first role as Chief Executive, having the protected space and time to talk through the problems and issues, and the effect on me as a person, has been invaluable. Amanda has the skills, insight and experience to support the person and the organisation so that each can benefit."</p>
+        </div>
+    </div>
+</section>
+
+<section class="alt-bg">
+    <div class="container">
+        <h2 class="text-center">You Are Not Alone in This</h2>
+        <p class="section-subtitle text-center"><strong>Whatever you are facing, it helps to know that others have been here too.</strong> These are some of the issues I regularly work with. Each link explains how therapy can help.</p>
+        <div class="issues-grid" style="justify-content:center;">
+            <a href="issues.html#stress-anxiety" class="issue-tag">Stress &amp; Anxiety</a>
+            <a href="issues.html#trauma" class="issue-tag">Trauma &amp; PTSD</a>
+            <a href="issues.html#boundaries" class="issue-tag">Boundaries</a>
+            <a href="issues.html#bullying" class="issue-tag">Bullying</a>
+            <a href="issues.html#overwhelm" class="issue-tag">Overwhelm &amp; Burnout</a>
+            <a href="issues.html#imposter" class="issue-tag">Imposter Syndrome</a>
+            <a href="issues.html#confidence" class="issue-tag">Confidence</a>
+            <a href="issues.html#crisis" class="issue-tag">Crisis</a>
+            <a href="issues.html#wealth" class="issue-tag">Wealth &amp; HNWI</a>
+            <a href="issues.html#retirement" class="issue-tag">Retirement</a>
+            <a href="issues.html" class="issue-tag">Anger</a>
+            <a href="issues.html" class="issue-tag">Bereavement</a>
+            <a href="issues.html" class="issue-tag">Childhood Abuse</a>
+            <a href="issues.html" class="issue-tag">Domestic Abuse</a>
+            <a href="issues.html" class="issue-tag">Relationships</a>
+            <a href="issues.html" class="issue-tag">Sexuality</a>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <div class="grid-2">
+            <div>
+                <h2>Get a Sense of How I Work</h2>
+                <p style="color:#444; margin-bottom:16px;"><strong>Wondering what it would be like to work with me?</strong> This podcast I recorded for Legally Speaking covers lawyers and stress, and gives you a good sense of who I am and how I work.</p>
+                <div class="podcast-placeholder">
+                    <p style="font-weight:700; text-transform:uppercase; margin-bottom:4px;">Audio Player Placeholder</p>
+                    <p style="font-style:italic;">Mental Health in the City Podcast</p>
+                </div>
+            </div>
+            <div>
+                <div class="img-placeholder" style="min-height:240px;">
+                    <span class="label">Image Placeholder</span>
+                    <span class="alt-text">Alt: Amanda speaking or podcast recording image</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="trust-bar">
+    <div class="container">
+        <h3 style="text-align:center; font-size:16px; text-transform:uppercase; letter-spacing:1px; color:#999; margin-bottom:16px;">Credentials &amp; Experience</h3>
+        <div class="trust-items">
+            <div class="trust-item"><strong>Practising since 2004</strong></div>
+            <div class="trust-item">|</div>
+            <div class="trust-item"><strong>BACP Accredited</strong> Member</div>
+            <div class="trust-item">|</div>
+            <div class="trust-item"><strong>Humanistic &amp; Integrative</strong> Psychotherapist</div>
+            <div class="trust-item">|</div>
+            <div class="trust-item">City of London &amp; Online</div>
+        </div>
+    </div>
+</div>
+
+<div class="cta-banner">
+    <div class="container">
+        <h2>You Do Not Have to Carry This Alone</h2>
+        <p>Whether you have a specific issue or simply need space to think, I would be glad to hear from you.</p>
+        <a href="contact.html" class="btn-primary">Book a Conversation</a>
+    </div>
+</div>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h4>Amanda Falkson</h4>
+                <p style="margin-bottom:12px;">Psychotherapist and counsellor in the City of London. Supporting individuals through personal and professional challenges since 2004. Face to face in the City and online across the UK and internationally.</p>
+                <p>Accredited member of the British Association for Counselling &amp; Psychotherapy.</p>
+            </div>
+            <div>
+                <h4>Pages</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="issues.html">Issues I Work With</a></li>
+                    <li><a href="testimonials.html">Testimonials</a></li>
+                    <li><a href="faq.html">FAQs</a></li>
+                    <li><a href="pricing.html">Pricing &amp; Payment</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="what-to-expect.html">What to Expect</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p style="margin-bottom:8px;"><a href="tel:07775570208">07775 570208</a></p>
+                <p style="margin-bottom:16px;">City of London &amp; Online</p>
+                <a href="contact.html" class="btn-primary" style="font-size:16px; padding:10px 20px;">Book a Conversation</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Amanda Falkson. All rights reserved. | <a href="content-checklist.html">Content Checklist</a></p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

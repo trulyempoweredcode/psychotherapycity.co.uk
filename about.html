@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>About Amanda Falkson | City of London Psychotherapist</title>
+    <meta name="description" content="Learn about Amanda Falkson, a senior psychotherapist practising in the City of London since 2004. BACP accredited, specialising in professionals and HNWI.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Inter', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 16px; line-height: 1.6; color: #222; background: #fff; }
+        a { color: #222; text-decoration: underline; }
+        a:hover { color: #444; }
+        .container { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+        nav { background: #fff; border-bottom: 1px solid #ccc; padding: 16px 0; position: sticky; top: 0; z-index: 100; }
+        .nav-inner { max-width: 960px; margin: 0 auto; padding: 0 24px; display: flex; justify-content: space-between; align-items: center; }
+        .nav-brand { font-size: 18px; font-weight: 700; text-decoration: none; color: #222; }
+        .nav-brand span { font-weight: 400; color: #666; font-size: 16px; display: block; }
+        .nav-links { display: flex; gap: 24px; align-items: center; list-style: none; flex-wrap: wrap; }
+        .nav-links a { text-decoration: none; color: #444; font-size: 16px; }
+        .nav-links a:hover { color: #222; }
+        .nav-links .active a { font-weight: 600; color: #222; }
+        .nav-dropdown { position: relative; }
+        .nav-dropdown-menu { display: none; position: absolute; top: 100%; left: 0; background: #fff; border: 1px solid #ccc; padding: 8px 0; min-width: 220px; white-space: nowrap; z-index: 200; }
+        .nav-dropdown:hover .nav-dropdown-menu { display: block; }
+        .nav-dropdown-menu a { display: block; padding: 8px 20px; font-size: 16px; }
+        .nav-dropdown-menu a:hover { background: #f5f5f5; }
+        .nav-cta { background: #222; color: #fff !important; padding: 10px 20px; text-decoration: none !important; font-weight: 600; font-size: 16px; }
+        .nav-cta:hover { background: #444; }
+        .nav-toggle { display: none; background: none; border: 1px solid #ccc; padding: 8px 12px; font-size: 16px; cursor: pointer; }
+        @media (max-width: 768px) {
+            .nav-toggle { display: block; }
+            .nav-links { display: none; flex-direction: column; width: 100%; gap: 0; padding-top: 16px; }
+            .nav-links.open { display: flex; }
+            .nav-links li { padding: 8px 0; }
+            .nav-dropdown-menu { position: static; border: none; padding-left: 16px; display: none; }
+            .nav-dropdown:hover .nav-dropdown-menu { display: block; }
+        }
+        .hero-inner { background: #f5f5f5; padding: 64px 0; }
+        .hero-inner h1 { font-size: 36px; font-weight: 700; margin-bottom: 12px; }
+        .hero-inner .micro-proof { font-size: 16px; color: #666; margin-top: 8px; }
+        .img-placeholder { border: 2px dashed #999; background: #f5f5f5; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 15px; min-height: 200px; text-align: center; color: #666; }
+        .img-placeholder .label { font-weight: 700; text-transform: uppercase; font-size: 16px; margin-bottom: 4px; }
+        .img-placeholder .alt-text { font-size: 16px; font-style: italic; }
+        section { padding: 64px 0; }
+        section.alt-bg { background: #f5f5f5; }
+        h2 { font-size: 28px; font-weight: 700; margin-bottom: 16px; }
+        h3 { font-size: 20px; font-weight: 600; margin-bottom: 12px; }
+        .section-subtitle { font-size: 18px; color: #666; margin-bottom: 32px; }
+        .text-center { text-align: center; }
+        .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; }
+        @media (max-width: 768px) { .grid-2 { grid-template-columns: 1fr; } }
+        .testimonial { border-left: 3px solid #999; padding: 24px 32px; margin: 24px 0; background: #f5f5f5; }
+        .testimonial p { font-style: italic; color: #444; margin-bottom: 8px; }
+        .btn-primary { display: inline-block; background: #222; color: #fff; padding: 14px 32px; text-decoration: none; font-weight: 600; font-size: 16px; }
+        .btn-primary:hover { background: #444; color: #fff; }
+        .btn-secondary { display: inline-block; background: #fff; color: #222; padding: 14px 32px; text-decoration: none; font-weight: 600; font-size: 16px; border: 2px solid #222; }
+        .btn-secondary:hover { background: #f5f5f5; }
+        .trust-bar { padding: 40px 0; background: #f5f5f5; border-top: 1px solid #ccc; }
+        .trust-items { display: flex; gap: 32px; justify-content: center; flex-wrap: wrap; margin-top: 16px; }
+        .trust-item { font-size: 16px; color: #444; }
+        .trust-item strong { color: #222; }
+        .cta-banner { padding: 64px 0; background: #333; color: #fff; text-align: center; }
+        .cta-banner h2 { color: #fff; margin-bottom: 12px; }
+        .cta-banner p { color: #ccc; margin-bottom: 24px; font-size: 18px; }
+        .cta-banner .btn-primary { background: #fff; color: #222; }
+        .cta-banner .btn-primary:hover { background: #f5f5f5; }
+        footer { background: #222; color: #999; padding: 48px 0 24px; }
+        footer h4 { color: #fff; font-size: 18px; margin-bottom: 12px; }
+        footer a { color: #999; }
+        footer a:hover { color: #fff; }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px; margin-bottom: 32px; }
+        @media (max-width: 768px) { .footer-grid { grid-template-columns: 1fr; } }
+        .footer-bottom { border-top: 1px solid #444; padding-top: 24px; font-size: 16px; text-align: center; }
+        .footer-links { list-style: none; }
+        .footer-links li { margin-bottom: 8px; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="nav-inner">
+        <a href="index.html" class="nav-brand">Amanda Falkson<span>Psychotherapist &amp; Counsellor</span></a>
+        <button class="nav-toggle" aria-label="Toggle navigation" onclick="document.querySelector('.nav-links').classList.toggle('open')">Menu</button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li class="active"><a href="about.html">About</a></li>
+            <li class="nav-dropdown">
+                <a href="issues.html">Issues I Work With &#9662;</a>
+                <div class="nav-dropdown-menu">
+                    <a href="issues.html#stress-anxiety">Stress &amp; Anxiety</a>
+                    <a href="issues.html#trauma">Trauma &amp; PTSD</a>
+                    <a href="issues.html#boundaries">Boundaries</a>
+                    <a href="issues.html#bullying">Bullying &amp; Undermining</a>
+                    <a href="issues.html#overwhelm">Overwhelm &amp; Burnout</a>
+                    <a href="issues.html#imposter">Imposter Syndrome</a>
+                    <a href="issues.html#confidence">Confidence &amp; Self-belief</a>
+                    <a href="issues.html#crisis">Crisis</a>
+                    <a href="issues.html#wealth">Wealth &amp; HNWI</a>
+                    <a href="issues.html#retirement">Retirement</a>
+                </div>
+            </li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="faq.html">FAQs</a></li>
+            <li><a href="pricing.html">Pricing &amp; Payment</a></li>
+            <li><a href="contact.html" class="nav-cta">Book a Conversation</a></li>
+        </ul>
+    </div>
+</nav>
+
+<div class="hero-inner">
+    <div class="container">
+        <h1>About Amanda</h1>
+        <p style="font-size:18px; color:#444; max-width:640px;">Practising as a psychotherapist in the City of London since 2004, supporting individuals to gain perspective, navigate challenges and make thoughtful, informed decisions about their lives.</p>
+        <p class="micro-proof">Accredited member of the British Association for Counselling &amp; Psychotherapy</p>
+    </div>
+</div>
+
+<!-- SECTION 1: Personal journey / empathy first -->
+<section>
+    <div class="container">
+        <div class="grid-2">
+            <div>
+                <h2>Why I Became a Psychotherapist</h2>
+                <p style="margin-bottom:16px;">My journey into psychotherapy began with my own experience as a client. Therapy helped me feel understood, grounded and more at ease in myself. It strengthened my sense of identity and belonging, something that continues to shape the way I practise today.</p>
+                <p style="margin-bottom:16px;">I see clients face to face in the City of London and work online across the UK and internationally.</p>
+                <p>Before retraining, I worked in advertising and hospitality, experience that gives me a grounded understanding of the pressures and responsibilities many professionals face. I also co-founded The Food Chain, a charity supporting people living with HIV/AIDS, and served as an independent advisor to the City of London Police.</p>
+            </div>
+            <div>
+                <div class="img-placeholder" style="min-height:360px;">
+                    <span class="label">Image Placeholder</span>
+                    <span class="alt-text">Alt: Amanda Falkson in a professional but warm setting</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- MID-PAGE CTA -->
+<div class="cta-banner">
+    <div class="container">
+        <h2>I Would Be Glad to Hear From You</h2>
+        <p>If something here resonates, the first step is simply a conversation.</p>
+        <a href="contact.html" class="btn-primary">Book a Conversation</a>
+    </div>
+</div>
+
+<!-- SECTION 2: Training & Qualifications -->
+<section class="alt-bg">
+    <div class="container">
+        <h2>The Training and Experience Behind Your Sessions</h2>
+        <p style="margin-bottom:16px;">I trained in Humanistic and Integrative Psychotherapy at Spectrum, one of the most established and renowned training organisations in the world, committed to the development of Humanistic and Integrative Psychotherapy.</p>
+        <p style="margin-bottom:16px;">I have completed further postgraduate training in Solution Focused Therapy, Transactional Analysis, Family Constellations, trauma-informed approaches and Somatic Experiencing.</p>
+        <p>I am an accredited member of the British Association for Counselling &amp; Psychotherapy and Coaching Division.</p>
+    </div>
+</section>
+
+<!-- SECTION 3: Who I Work With -->
+<section>
+    <div class="container">
+        <h2>You May Recognise Yourself Here</h2>
+        <p style="margin-bottom:16px;">As a senior City of London psychotherapist, I work extensively with lawyers, financial services professionals, creatives, and high net worth individuals. These are people often managing significant responsibility while navigating private pressures.</p>
+        <p>Whether you are dealing with <a href="issues.html#overwhelm">workplace overwhelm</a>, a <a href="issues.html#crisis">personal crisis</a>, questions about <a href="issues.html#confidence">confidence and self-belief</a>, or the unique challenges that come with <a href="issues.html#wealth">wealth</a>, I offer a discreet, confidential space to work things through.</p>
+        <div style="margin-top:24px;">
+            <a href="testimonials.html" class="btn-secondary">Read What Clients Say</a>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="alt-bg">
+    <div class="container">
+        <div class="testimonial" style="background:#fff;">
+            <p>"It requires a particular set of skills to empower people to talk freely about their problems, drawing out not only the key difficulties but also underlying issues which may not have been apparent. I felt safe in the knowledge that our discussions were confidential and emotionally secure in the empathetic environment which Amanda provided, free to discuss concerns which otherwise might have remained buried, without anxiety or fear."</p>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 4: My Approach -->
+<section>
+    <div class="container">
+        <h2>What Working Together Actually Looks Like</h2>
+        <p style="margin-bottom:16px;">I practise Humanistic and Integrative Psychotherapy, an approach that does justice to the whole person: mind, body, emotions and spirit. It represents a broad range of psychotherapeutic methods and each method recognises the self-healing capacities of the client.</p>
+        <p style="margin-bottom:16px;">My belief is that the relationship between client and therapist is crucial and therapy should be a humanising process for both parties. My receptivity, emotional responsiveness and level of personal skill is as relevant to the therapeutic process as my theoretical frame of reference or any techniques I might employ.</p>
+        <p style="margin-bottom:16px;">Integrity, acceptance, healthy contact and communication are the basis of an authentic meeting of equals in the therapeutic relationship.</p>
+        <p>Humanistic and Integrative Psychotherapy has its focus more on the here and now. The past is addressed only if it is relevant to you.</p>
+        <div style="margin-top:24px;">
+            <a href="what-to-expect.html" class="btn-secondary">What to Expect From Working With Me</a>
+        </div>
+    </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+    <div class="container">
+        <h3 style="text-align:center; font-size:16px; text-transform:uppercase; letter-spacing:1px; color:#999; margin-bottom:16px;">Credentials &amp; Experience</h3>
+        <div class="trust-items">
+            <div class="trust-item"><strong>Practising since 2004</strong></div>
+            <div class="trust-item">|</div>
+            <div class="trust-item"><strong>BACP Accredited</strong> Member</div>
+            <div class="trust-item">|</div>
+            <div class="trust-item"><strong>Humanistic &amp; Integrative</strong> Psychotherapist</div>
+            <div class="trust-item">|</div>
+            <div class="trust-item">Trained at <strong>Spectrum</strong></div>
+        </div>
+    </div>
+</div>
+
+<!-- FINAL CTA -->
+<div class="cta-banner">
+    <div class="container">
+        <h2>When You Are Ready, I Am Here</h2>
+        <p>Whether you have a specific issue in mind or simply want to explore how therapy might help, I would be glad to hear from you.</p>
+        <a href="contact.html" class="btn-primary">Book a Conversation</a>
+    </div>
+</div>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h4>Amanda Falkson</h4>
+                <p style="margin-bottom:12px;">Psychotherapist and counsellor in the City of London. Supporting individuals through personal and professional challenges since 2004.</p>
+                <p>Accredited member of the British Association for Counselling &amp; Psychotherapy.</p>
+            </div>
+            <div>
+                <h4>Pages</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="issues.html">Issues I Work With</a></li>
+                    <li><a href="testimonials.html">Testimonials</a></li>
+                    <li><a href="faq.html">FAQs</a></li>
+                    <li><a href="pricing.html">Pricing &amp; Payment</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="what-to-expect.html">What to Expect</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p style="margin-bottom:8px;"><a href="tel:07775570208">07775 570208</a></p>
+                <p style="margin-bottom:16px;">City of London &amp; Online</p>
+                <a href="contact.html" class="btn-primary" style="font-size:16px; padding:10px 20px;">Book a Conversation</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Amanda Falkson. All rights reserved. | <a href="content-checklist.html">Content Checklist</a></p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
